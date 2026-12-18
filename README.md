@@ -13,6 +13,12 @@ fourth-year/
     COE758/
     ELE-digital-ic-design/
     CPS-course/
+  semester-8/          Winter 2027
+    ELE863-vlsi/
+    COE838-soc-design/
+    COE818-computer-architecture/
+    ELE888-intelligent-systems/
+    CEN800/
 ```
 
 Each course folder has a README that says what the course covers and what is in the folder.
