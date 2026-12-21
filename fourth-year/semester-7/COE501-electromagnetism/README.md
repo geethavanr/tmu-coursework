@@ -8,6 +8,7 @@ Electromagnetic fields from the ground up: vector calculus, static electric and 
 - [visual-resources.md](visual-resources.md): videos and animations that explain each topic visually.
 - [aid-sheet.pdf](aid-sheet.pdf): a four-page reference sheet covering the whole course — every formula, with short notes on when to use each one and how the pieces connect. Set in a handwriting font built from my own writing.
 - [pamphlets/](pamphlets): one short booklet per module, working through the ideas in order with figures.
+- [review-workbook.pdf](review-workbook.pdf): 23 practice problems covering the whole course, one per page with room to work. Each says where it came from. Problems only — no solutions.
 
 ## Pamphlets
 
